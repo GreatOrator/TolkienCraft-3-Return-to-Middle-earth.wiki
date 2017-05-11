@@ -1,0 +1,9 @@
+**Q:** How do I get the map?
+
+**A:** Short answer, you don't...yet. It will get released as an alpha when I feel there is enough content to make it worth player's while.
+
+Long answer, currently only my patrons on Patreon can download or you have to sign up to be a member on Prospercraft as they are alpha testing for me.
+
+**Q:** The quest book is not working.
+
+**A:** Well, there is a reason for the recorder NPC (if you are lucky enough to have map access), otherwise the book is in edit mode.  type /bq_admin edit false to play normally.
