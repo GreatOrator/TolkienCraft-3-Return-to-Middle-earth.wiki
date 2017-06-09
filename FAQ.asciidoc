@@ -1,8 +1,6 @@
 **Q:** How do I get the map?
 
-**A:** Short answer, you don't...yet. It will get released as an alpha when I feel there is enough content to make it worth player's while.
-
-Long answer, currently only my patrons on Patreon can download or you have to sign up to be a member on Prospercraft as they are alpha testing for me.
+**A:** Use the in-game Main Menu.  There is a Map Download button, the links to download are there.  There are three downloads.  One for the main map, one for the overworld and one for the player housing areas.  The main one is more likely what you will get if this is the first time playing.  The overworld is intended to be for when there are map updates as it only replaces the overworld (which you should not be building in) and the Player Housing one is intended more for server owners if they need additional Player Housing, such as on a busy server where there are more than 27 houses needed for players.
 
 **Q:** The quest book is not working.
 
